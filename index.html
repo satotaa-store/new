@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>বন্ধুদের আড্ডা | Social Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo-search">
+      <div class="logo">b</div>
+      <div class="search-box">
+        <input type="text" placeholder="পেজে খুঁজুন" />
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+      <button class="nav-item active">হোম</button>
+      <button class="nav-item">ভিডিও</button>
+      <button class="nav-item">মার্কেটপ্লেস</button>
+      <button class="nav-item">গ্রুপ</button>
+      <button class="nav-item">গেমিং</button>
+    </nav>
+
+    <div class="profile-actions">
+      <button class="action-btn">🔔</button>
+      <button class="action-btn">💬</button>
+      <button class="profile-mini">
+        <img src="https://i.pravatar.cc/64?img=12" alt="প্রোফাইল" />
+        <span>রাহাত</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="left-sidebar card">
+      <ul>
+        <li>👤 আমার প্রোফাইল</li>
+        <li>🧑‍🤝‍🧑 বন্ধু</li>
+        <li>🏪 মার্কেটপ্লেস</li>
+        <li>👥 গ্রুপ</li>
+        <li>📺 ওয়াচ</li>
+        <li>📅 ইভেন্টস</li>
+      </ul>
+    </aside>
+
+    <main class="feed">
+      <section class="card create-post">
+        <div class="create-top">
+          <img src="https://i.pravatar.cc/64?img=12" alt="রাহাত" />
+          <input type="text" placeholder="রাহাত, তুমি কী ভাবছো?" />
+        </div>
+        <div class="create-actions">
+          <button>🎥 লাইভ</button>
+          <button>🖼️ ছবি/ভিডিও</button>
+          <button>😊 অনুভূতি</button>
+        </div>
+      </section>
+
+      <article class="card post" data-likes="1200" data-comments="280">
+        <div class="post-header">
+          <img src="https://i.pravatar.cc/64?img=14" alt="নুসরাত" />
+          <div>
+            <h3>নুসরাত ইসলাম</h3>
+            <p>২ ঘন্টা আগে · 🌐</p>
+          </div>
+        </div>
+        <p class="post-text">আজকের সূর্যাস্তটা সত্যিই অসাধারণ ছিল! 🌅</p>
+        <img class="post-image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="সমুদ্রের সূর্যাস্ত" />
+        <div class="post-stats">
+          <span class="likes-count">👍 1200</span>
+          <span class="comments-count">💬 280 মন্তব্য</span>
+          <span>↪️ 74 শেয়ার</span>
+        </div>
+        <div class="post-actions">
+          <button class="react-toggle">👍 রিঅ্যাকশন</button>
+          <button class="comment-toggle">💬 কমেন্ট</button>
+          <button>↪️ শেয়ার</button>
+        </div>
+
+        <div class="reaction-panel" hidden>
+          <button class="reaction-btn" data-reaction="👍">👍</button>
+          <button class="reaction-btn" data-reaction="❤️">❤️</button>
+          <button class="reaction-btn" data-reaction="😂">😂</button>
+          <button class="reaction-btn" data-reaction="😮">😮</button>
+          <button class="reaction-btn" data-reaction="😢">😢</button>
+          <button class="reaction-btn" data-reaction="😡">😡</button>
+        </div>
+
+        <div class="comments-section" hidden>
+          <ul class="comment-list">
+            <li><strong>মায়া:</strong> দারুণ ছবি! 😍</li>
+          </ul>
+          <form class="comment-form">
+            <input type="text" class="comment-input" placeholder="একটি মন্তব্য লিখুন..." required />
+            <button type="submit">পোস্ট</button>
+          </form>
+        </div>
+      </article>
+
+      <article class="card post" data-likes="450" data-comments="94">
+        <div class="post-header">
+          <img src="https://i.pravatar.cc/64?img=8" alt="সাব্বির" />
+          <div>
+            <h3>সাব্বির হোসেন</h3>
+            <p>গতকাল · 🌐</p>
+          </div>
+        </div>
+        <p class="post-text">নতুন ওয়েব ডিজাইন কেমন লাগলো? 👨‍💻🔥</p>
+        <div class="code-preview">&lt;div class="awesome-page"&gt;...&lt;/div&gt;</div>
+        <div class="post-stats">
+          <span class="likes-count">❤️ 450</span>
+          <span class="comments-count">💬 94 মন্তব্য</span>
+          <span>↪️ 21 শেয়ার</span>
+        </div>
+        <div class="post-actions">
+          <button class="react-toggle">👍 রিঅ্যাকশন</button>
+          <button class="comment-toggle">💬 কমেন্ট</button>
+          <button>↪️ শেয়ার</button>
+        </div>
+
+        <div class="reaction-panel" hidden>
+          <button class="reaction-btn" data-reaction="👍">👍</button>
+          <button class="reaction-btn" data-reaction="❤️">❤️</button>
+          <button class="reaction-btn" data-reaction="🔥">🔥</button>
+          <button class="reaction-btn" data-reaction="👏">👏</button>
+          <button class="reaction-btn" data-reaction="🤯">🤯</button>
+        </div>
+
+        <div class="comments-section" hidden>
+          <ul class="comment-list">
+            <li><strong>রাফি:</strong> খুব সুন্দর UI হয়েছে!</li>
+          </ul>
+          <form class="comment-form">
+            <input type="text" class="comment-input" placeholder="একটি মন্তব্য লিখুন..." required />
+            <button type="submit">পোস্ট</button>
+          </form>
+        </div>
+      </article>
+    </main>
+
+    <aside class="right-sidebar card">
+      <h3>যোগাযোগ</h3>
+      <ul>
+        <li><span class="status online"></span>তানভীর</li>
+        <li><span class="status online"></span>মেহজাবিন</li>
+        <li><span class="status"></span>আরিফ</li>
+        <li><span class="status online"></span>সাজিদ</li>
+        <li><span class="status"></span>ইশিতা</li>
+      </ul>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
